@@ -1,4 +1,4 @@
-# Python Engineering & Security Workspace 🐍
+# Espacio de trabajo de Python y seguridad 🐍
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -6,85 +6,85 @@
 ![Red Team](https://img.shields.io/badge/Red_Team-Offensive_Ops-darkred?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Blue Team](https://img.shields.io/badge/Blue_Team-Defensive_Ops-blue?style=for-the-badge&logo=fortinet&logoColor=white)
 
-This repository is a comprehensive engineering workspace dedicated to advanced Python programming, data analysis, and full-spectrum cybersecurity operations. It is intentionally structured to showcase a progression from foundational logic challenges to complex neural networks and applied security tooling.
+Este repositorio es un espacio de trabajo dedicado a la programación avanzada en Python, el análisis de datos y la ciberseguridad. Está organizado para mostrar una progresión desde retos básicos de lógica hasta redes neuronales y herramientas de seguridad aplicada.
 
-## 🗂️ Repository Architecture & Scope
+## 🗂️ Arquitectura y alcance del repositorio
 
-Rather than a single monolithic application, this workspace contains modular, standalone projects categorized by their technical discipline and complexity level:
+En lugar de una sola aplicación, contiene proyectos modulares e independientes, clasificados por disciplina y nivel de complejidad:
 
-* **🛡️ Cybersecurity (Red & Blue Team):** Applied security tooling covering both **Red Team** operations (offensive scripting, footprinting, concurrent network scanners) and **Blue Team** operations (defensive auditing, secure protocols, local environment hardening).
-* **📊 Data Analysis & AI (Análisis de Datos):** Advanced data processing implementations featuring dedicated modules for complex **Algorithms** and machine learning **Neural Networks**.
-* **🧠 Progressive Engineering (Ejercicios & Retos):** A strictly organized learning and logic path containing scripts divided by complexity (`Principiante`, `Intermedio`, `Avanzado`) alongside a complete `100 Days of Code` challenge focusing on core Python mechanics, memory management, and data structures.
-* **🛠️ Practical Utilities (QR Generators):** Functional automation scripts for generating and managing QR codes across various formats (Links, Images, and Text).
-* **💾 Database Operations:** Local persistence implementations handling relational CRUD operations utilizing `SQLite3` (e.g., inventory systems and URL tracking).
+* **🛡️ Ciberseguridad (Red y Blue Team):** herramientas de seguridad aplicada para operaciones de **Red Team** (scripting ofensivo, reconocimiento, escáneres de red concurrentes) y de **Blue Team** (auditoría defensiva, protocolos seguros, endurecimiento del entorno local).
+* **📊 Análisis de datos e IA:** procesamiento avanzado de datos con módulos dedicados a **algoritmos** y **redes neuronales**.
+* **🧠 Ejercicios y retos:** ruta de aprendizaje ordenada con scripts por nivel (`Principiante`, `Intermedio`, `Avanzado`) y un reto completo de `100 días de código` sobre la mecánica central de Python, manejo de memoria y estructuras de datos.
+* **🛠️ Utilidades (generadores de QR):** scripts para generar y gestionar códigos QR de enlaces, imágenes y texto.
+* **💾 Bases de datos:** persistencia local con operaciones CRUD relacionales en `SQLite3` (por ejemplo, inventarios y seguimiento de URL).
 
-## 💻 Tech Stack & Libraries
+## 💻 Tecnologías y bibliotecas
 
-* **Core Language:** Python 3.x (OOP, Multithreading)
-* **Data & AI:** `TensorFlow`, `NumPy`, `Pandas`, `Matplotlib`
-* **Security & Networking:** `cryptography`, `socket`, `threading`
-* **Data Handling:** `sqlite3`, `requests`, `bs4` (BeautifulSoup)
-* **System Automation:** `os`, `sys`, custom internal logging
+* **Lenguaje:** Python 3.x (POO, multihilo)
+* **Datos e IA:** `TensorFlow`, `NumPy`, `Pandas`, `Matplotlib`
+* **Seguridad y redes:** `cryptography`, `socket`, `threading`
+* **Manejo de datos:** `sqlite3`, `requests`, `bs4` (BeautifulSoup)
+* **Automatización del sistema:** `os`, `sys` y registro interno propio
 
-## 🚀 Getting Started
+## 🚀 Primeros pasos
 
-To explore, review, or run these scripts locally within a Windows environment:
+Para explorar o ejecutar estos scripts en Windows:
 
-1. Clone the repository:
+1. Clona el repositorio:
    ```bash
    git clone https://github.com/jp-software-dev/python-practice.git
    ```
 
-2. Navigate into the project directory:
+2. Entra a la carpeta del proyecto:
    ```bash
    cd python-practice
    ```
 
-3. Install the third-party libraries used by some scripts (the rest only need the standard library):
+3. Instala las bibliotecas externas que usan algunos scripts (los demás solo requieren la biblioteca estándar):
    ```bash
    pip install requests beautifulsoup4 "qrcode[pil]" pillow pygame psutil colorama
    ```
 
-4. Run any script (use quotes, many paths contain spaces):
+4. Ejecuta cualquier script (usa comillas, muchas rutas tienen espacios):
    ```bash
    python "Ejercicios Intermedio/juego_snake.py"
    ```
 
-> For the socket chat, start `servidor.py` first and then one or more `cliente.py` in separate terminals.
+> Para el chat con sockets, inicia primero `servidor.py` y después uno o más `cliente.py` en terminales separadas.
 
-## 📚 How to Learn With This Repository
+## 📚 Cómo aprender con este repositorio
 
-This repo is my own learning path, shared so anyone can follow it. If you are starting with Python, you can use it as a step-by-step guide: every script is short, standalone and focused on one idea, so you can open it, read it, run it and change it without setting anything else up.
+Este repositorio es mi propia ruta de aprendizaje, compartida para que cualquiera la siga. Si estás empezando con Python, úsalo como guía paso a paso: cada script es corto, independiente y se centra en una idea, así que puedes abrirlo, leerlo, ejecutarlo y cambiarlo sin configurar nada más.
 
-> Comments, variable names and console messages are mostly in **Spanish**.
+> Los comentarios, nombres de variables y mensajes de consola están en su mayoría en **español**.
 
-### 🧭 Suggested path
+### 🧭 Ruta sugerida
 
-Follow the folders in this order. Each stage builds on the previous one.
+Sigue las carpetas en este orden. Cada etapa se apoya en la anterior.
 
-| Step | Folder | What you will learn |
+| Paso | Carpeta | Qué aprenderás |
 | --- | --- | --- |
-| 1 | `Curso Python/` | The basics: variables, input, type conversion, strings, indexing, lists, tuples, sets, dictionaries, `if`, `for` / `while` loops and `break` / `continue`. |
-| 2 | `Reto de 100 Dias/` | Daily practice. Short exercises (`P1.py`, `P2.py`…) that start with simple math and grow into functions, `lambda`, `map` and classes. Do one per day. |
-| 3 | `Ejercicios Principiante/` | Your first complete programs: games (hangman, rock-paper-scissors, guessing), a tip calculator, unit converter, To-Do list, Pomodoro timer, file organizer and small apps that call public APIs. |
-| 4 | `Ejercicios Intermedio/` | Real-world tools: SQLite databases (URL shortener, inventory), web scraping, a crypto price viewer, an image editor with Pillow, a Snake game with Pygame, a notes app with password hashing and a voting system. |
-| 5 | `Ejercicios Intermedio/Ejercicios con Sockets/` | Networking from zero: TCP and UDP sockets, DNS lookups, IP conversion and XML-RPC. Files ending in `.1` are the client for the server with the same number (run `3.py`, then `3.1.py`). |
-| 6 | `Ejercicios Intermedio/Aplicación de Chat con Sockets/` | Puts the networking together: a multi-client chat using sockets and threads. |
-| 7 | `Ejercicios Avanzado/` | Multithreading with a port scanner and a GUI calendar with Tkinter. |
-| 8 | `Qr-Enlaces/`, `Qr-Imagenes/`, `Qr-Texto/` | Small automation utilities that generate QR codes. |
+| 1 | `Curso Python/` | Lo básico: variables, entrada, conversión de tipos, cadenas, índices, listas, tuplas, conjuntos, diccionarios, `if`, ciclos `for` / `while` y `break` / `continue`. |
+| 2 | `Reto de 100 Dias/` | Práctica diaria. Ejercicios cortos (`P1.py`, `P2.py`…) que empiezan con matemáticas simples y llegan a funciones, `lambda`, `map` y clases. Haz uno por día. |
+| 3 | `Ejercicios Principiante/` | Tus primeros programas completos: juegos (ahorcado, piedra papel o tijera, adivinanzas), calculadora de propinas, conversor de unidades, lista de tareas, temporizador Pomodoro, organizador de archivos y apps que consultan APIs públicas. |
+| 4 | `Ejercicios Intermedio/` | Herramientas del mundo real: bases SQLite (acortador de URL, inventario), extracción de datos web, visor de precios de criptomonedas, editor de imágenes con Pillow, juego Snake con Pygame, app de notas con hash de contraseñas y sistema de votación. |
+| 5 | `Ejercicios Intermedio/Ejercicios con Sockets/` | Redes desde cero: sockets TCP y UDP, consultas DNS, conversión de IP y XML-RPC. Los archivos que terminan en `.1` son el cliente del servidor con el mismo número (ejecuta `3.py` y después `3.1.py`). |
+| 6 | `Ejercicios Intermedio/Aplicación de Chat con Sockets/` | Une lo de redes: un chat con varios clientes usando sockets e hilos. |
+| 7 | `Ejercicios Avanzado/` | Multihilo con un escáner de puertos y un calendario gráfico con Tkinter. |
+| 8 | `Qr-Enlaces/`, `Qr-Imagenes/`, `Qr-Texto/` | Pequeñas utilidades que generan códigos QR. |
 
-### 💡 Tips to get the most out of it
+### 💡 Consejos para aprovecharlo
 
-1. **Read before you run.** Try to predict what the script will print, then run it and compare.
-2. **Change one thing at a time.** Edit a value, a condition or a loop and see what happens. Breaking the code on purpose is one of the fastest ways to learn.
-3. **Rewrite it from scratch.** After understanding a script, close it and write your own version without looking.
-4. **Add a feature.** Every project can grow: add a score to a game, a new table to a database app, or a menu option to a tool.
-5. **Keep your own notes.** Write down what each script taught you; it becomes your personal cheat sheet.
+1. **Lee antes de ejecutar.** Intenta predecir qué imprimirá el script, ejecútalo y compara.
+2. **Cambia una cosa a la vez.** Modifica un valor, una condición o un ciclo y observa. Romper el código a propósito enseña rápido.
+3. **Reescríbelo desde cero.** Después de entender un script, ciérralo y escribe tu versión sin mirar.
+4. **Agrega una función.** Todo proyecto puede crecer: puntaje en un juego, una tabla nueva o una opción de menú.
+5. **Lleva tus propias notas.** Escribe lo que te enseñó cada script; serán tu acordeón.
 
-### ⚠️ About the security scripts
+### ⚠️ Sobre los scripts de seguridad
 
-The networking and security scripts (like the port scanner) are for learning how systems work. Only run them on your own computer or on networks and devices you have explicit permission to test.
+Los scripts de redes y seguridad (como el escáner de puertos) son para aprender cómo funcionan los sistemas. Úsalos solo en tu computadora o en redes y equipos donde tengas permiso explícito.
 
-### 🤝 Feedback
+### 🤝 Comentarios
 
-Found a bug, have an idea for a new exercise or a better way to solve one? Open an issue or a pull request. Suggestions are welcome.
+¿Encontraste un error, tienes una idea para otro ejercicio o una mejor forma de resolverlo? Abre un *issue* o un pull request. Las sugerencias son bienvenidas.
